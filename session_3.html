@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PART 3 · 바이브 코딩으로 업무 웹앱 만들기 · 리더를 위한 생성형 AI 실습</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="page-session">
+
+<div class="brandbar">
+  <div class="wrap">
+    <img src="images/logo-yuseong.png" alt="유성구" class="logo-yuseong">
+  </div>
+</div>
+
+<header class="header">
+  <div class="wrap">
+    <a class="home" href="index.html">← 보고받고 결정하는 리더를 위한 생성형 AI 실습</a>
+    <p class="eyebrow">PART 3</p>
+    <h1>바이브 코딩으로 업무 웹앱 만들기</h1>
+    <p class="subtitle">Gemini 캔버스로, 코드 없이 말로 만듭니다 — ‘행사 준비 D-day 점검판’을 만들고 말로 기능을 더한 뒤 부서에 공유합니다.</p>
+  </div>
+</header>
+
+<nav class="nav" id="site-nav"></nav>
+
+<main>
+  <div class="wrap">
+
+    <section class="card" id="vibe">
+      <h2><span class="num">01</span>바이브 코딩이란? · 캔버스(Canvas)란?</h2>
+      <p class="lead">코드를 몰라도 만들고 싶은 것을 <b>말로 설명</b>하면, AI가 프로그램을 만들어 주는 방식</p>
+      <ol class="steps">
+        <li><b>말로 요청</b><span>“행사 준비 점검판 만들어 줘”</span></li>
+        <li><b>화면 확인</b><span>AI가 만든 웹앱을 바로 눌러 보기</span></li>
+        <li><b>말로 수정</b><span>“담당 부서 칸도 추가해 줘”</span></li>
+      </ol>
+      <div class="box note"><span class="box-title">✓ 목표</span>필요한 업무 도구를, 개발 요청 없이 직접 만들어 봅니다.</div>
+      <h3>캔버스(Canvas) — 문서·웹페이지 등 결과물을 생성하는 작업 공간</h3>
+      <p>대화로 요청해 결과물을 만들고, 추가 지시로 수정·보완하며 대화로 다듬는 Gemini 작업공간입니다.</p>
+      <figure class="fig">
+        <img src="images/canvas.png" alt="Gemini 캔버스 작업 화면">
+        <figcaption>Gemini 캔버스 — 왼쪽 대화로 요청, 오른쪽에서 결과물 확인</figcaption>
+      </figure>
+    </section>
+
+    <section class="card" id="app">
+      <h2><span class="num">02</span>오늘 만들 웹앱: 행사 준비 D-day 점검판</h2>
+      <p class="lead">행사 준비 상황을 한눈에 — 4가지 기능을 갖춘 웹앱을 말로 만듭니다.</p>
+      <div class="tiles">
+        <div class="tile"><div class="t-no">1</div><b>D-day 표시</b><span>행사까지 남은 날을 크게</span></div>
+        <div class="tile"><div class="t-no">2</div><b>준비 항목 체크</b><span>완료하면 체크, 회색 처리</span></div>
+        <div class="tile"><div class="t-no">3</div><b>진행률 막대</b><span>몇 % 준비됐는지 한눈에</span></div>
+        <div class="tile"><div class="t-no">4</div><b>담당 부서 표시</b><span>누가 맡았는지 바로 확인</span></div>
+      </div>
+      <figure class="fig narrow">
+        <img src="images/dday-board.png" alt="행사 준비 D-day 점검판 완성 예시">
+        <figcaption>완성 예시 — 2027 OO구 가을 문화축제 D-day 점검판</figcaption>
+      </figure>
+    </section>
+
+    <section class="card" id="practice">
+      <h2><span class="num">03</span>실습 3-1. 행사 준비 D-day 점검판 만들기</h2>
+      <p class="lead">Gemini 입력창 <b>도구 → 캔버스</b> 선택 후 입력</p>
+      <div class="prompt" id="p3-01" data-label="실습 3-1 · 행사 준비 D-day 점검판 만들기"><pre>행사 준비 상황을 한눈에 보는 'D-day 점검판' 웹앱을 만들어줘.
+
+[입력] 행사명, 행사 날짜
+[화면] 맨 위에 행사명과 D-day를 크게 표시
+[점검 목록] 준비 항목을 추가·삭제하고, 완료하면 체크
+[진행률] 완료 비율을 막대그래프와 %로 표시
+[디자인] 흰 바탕, 큰 글씨, 휴대폰에서도 보기 좋게
+
+[예시 데이터] 행사명: 2027 OO구 가을 문화축제 / 날짜: 2027-10-08
+항목: 안전관리 계획 수립, 임시 주차장 확보, 부스 배치도 확정, 홍보물 제작, 자원봉사자 모집</pre></div>
+    </section>
+
+    <section class="card" id="upgrade">
+      <h2><span class="num">04</span>실습 3-2. 말로 기능 추가하기</h2>
+      <p class="lead">같은 대화창에서 <b>하나씩</b> 입력합니다.</p>
+      <div class="prompt-group">
+        <div class="prompt short" id="p3-02" data-label="실습 3-2 ① 담당 부서 칸 추가"><pre>각 항목 옆에 담당 부서를 적는 칸을 추가해줘.</pre></div>
+        <div class="prompt short" id="p3-03" data-label="실습 3-2 ② 완료 항목 정리"><pre>완료한 항목은 회색으로 바꾸고 목록 맨 아래로 보내줘.</pre></div>
+        <div class="prompt short" id="p3-04" data-label="실습 3-2 ③ 마감 임박 강조"><pre>D-day가 7일 이하로 남으면 숫자를 빨간색으로 강조해줘.</pre></div>
+        <div class="prompt short" id="p3-05" data-label="실습 3-2 ④ 유성구 색상 적용"><pre>색상을 진청색(#036EB8)과 금적색(#E52D1F) 중심으로 바꿔줘.</pre></div>
+      </div>
+    </section>
+
+    <section class="card" id="tips">
+      <h2><span class="num">05</span>고칠 때 요령 3가지</h2>
+      <div class="tiles">
+        <div class="tile"><div class="t-no">1</div><b>한 번에 하나씩 요청</b><span>1번에 수정 1가지</span></div>
+        <div class="tile"><div class="t-no">2</div><b>깨지면 그 부분만</b><span>“버튼이 안 눌려. 그 부분만 고쳐줘”</span></div>
+        <div class="tile"><div class="t-no">3</div><b>잘될 때 공유</b><span>마음에 들면 그 상태를 먼저 공유</span></div>
+      </div>
+      <div class="prompt-group">
+        <div class="prompt short" id="p3-06" data-label="요령 — 깨지면 그 부분만 고치기"><pre>버튼이 안 눌려. 그 부분만 고쳐줘</pre></div>
+        <div class="prompt short" id="p3-07" data-label="요령 — 가장 유용한 한 문장"><pre>나머지는 그대로 두고, ○○만 바꿔줘</pre></div>
+      </div>
+    </section>
+
+    <section class="card" id="share">
+      <h2><span class="num">06</span>완성한 웹앱 공유하고 내보내기</h2>
+      <p class="lead">캔버스 오른쪽 위 <b>공유</b> 버튼에서 시작합니다.</p>
+      <div class="table-wrap"><table class="table">
+        <thead><tr><th>방법</th><th>하는 법</th><th>언제</th></tr></thead>
+        <tbody>
+          <tr><td>공유 링크</td><td>‘공유’ → 링크 복사 → 메신저 전달</td><td>빠르게 보여 줄 때</td></tr>
+          <tr><td>Google Sites</td><td>내보내기 → 구글 사이트에 바로 게시</td><td>주소 하나로 부서에 공유</td></tr>
+          <tr><td>코드 다운로드</td><td>HTML 파일로 저장</td><td>PC에 보관하고 다시 열어 쓰기</td></tr>
+        </tbody>
+      </table></div>
+      <div class="box warn"><span class="box-title">⚠ 주의</span>링크·사이트를 받은 사람은 누구나 볼 수 있습니다 — 실명·연락처·내부 정보는 넣지 마세요.</div>
+      <h3>업무에 쓸 때 꼭 지킬 것</h3>
+      <div class="tiles">
+        <div class="tile"><div class="t-no">1</div><b>가상 데이터로</b><span>실명 · 연락처 · 내부 자료는 입력하지 않기</span></div>
+        <div class="tile"><div class="t-no">2</div><b>공개 링크 주의</b><span>링크를 받은 사람은 누구나 볼 수 있음</span></div>
+        <div class="tile"><div class="t-no">3</div><b>결과는 직접 확인</b><span>날짜 · 계산은 확인, 정식 업무 시스템을 대신하지 않음</span></div>
+      </div>
+      <div class="box note"><span class="box-title">✓ 원칙</span>사용 범위와 허용 도구는 구청 정보보안 지침을 먼저 따릅니다.</div>
+    </section>
+
+  </div>
+</main>
+
+<footer id="site-footer"></footer>
+<div id="toast">복사되었습니다 ✓</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script>initSessionPage(3);</script>
+</body>
+</html>

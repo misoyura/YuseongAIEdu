@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>리더를 위한 생성형 AI 실습 · 유성구청</title>
+<meta name="description" content="대전 유성구청 · 2026년 간부공무원 리더십 역량강화 교육 — 보고받고 결정하는 리더를 위한 생성형 AI 실습 프롬프트 자료실">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="page-index">
+
+<div class="brandbar">
+  <div class="wrap">
+    <img src="images/logo-yuseong.png" alt="유성구 YUSEONG DISTRICT" class="logo-yuseong">
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="kicker">유성구청 · 2026년 간부공무원 리더십 역량강화 교육</span>
+    <h1>보고받고 결정하는<br><em>리더를 위한</em><br>생성형 AI 실습</h1>
+    <p class="sub">스킬로 맡기고, 대화로 만들고, 예약으로 챙긴다 — 강의에서 쓰는 모든 실습 프롬프트를 PART별로 정리했습니다. 필요한 프롬프트를 찾아 <b>복사</b> 버튼 한 번으로 바로 붙여넣으세요.</p>
+    <div class="chips">
+      <span class="chip">제미나이 실습 · 90분</span>
+      <span class="chip">Gemini · ChatGPT · Claude</span>
+    </div>
+    <div class="hero-stats">
+      <div><strong>6</strong><span>PART</span></div>
+      <div><strong id="total-prompts">29</strong><span>실습 프롬프트</span></div>
+      <div><strong>2</strong><span>리더 업무 스킬</span></div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+
+    <section class="sec" id="parts">
+      <div class="part-grid" id="part-grid"></div>
+    </section>
+
+    <section class="sec" id="outcomes">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow-s">Today's Output</span>
+          <h2>오늘 만들 결과물 5가지</h2>
+        </div>
+        <p>90분 동안 직접 만들어 바로 업무에 가져갑니다.</p>
+      </div>
+      <div class="outcomes five">
+        <a class="outcome" href="session_2.html" style="text-decoration:none"><div class="o-no">1</div><b>리더 업무 스킬 2종</b><span>결과보고서 검토 · 결재 전 검토</span><small>PART 2 · Gemini</small></a>
+        <a class="outcome" href="session_3.html" style="text-decoration:none"><div class="o-no">2</div><b>행사 준비 점검판</b><span>말로 만드는 업무 웹앱 — D-day · 진행률 · 담당 부서</span><small>PART 3 · 캔버스</small></a>
+        <a class="outcome" href="session_4.html" style="text-decoration:none"><div class="o-no">3</div><b>크리스마스 이미지</b><span>카드 · 움짤 · 스티커</span><small>PART 4 · ChatGPT</small></a>
+        <a class="outcome" href="session_5.html" style="text-decoration:none"><div class="o-no">4</div><b>자동 일정 알림</b><span>아침 일정 브리핑 · 행사 전날 알림</span><small>PART 5 · Gemini</small></a>
+        <a class="outcome" href="session_6.html" style="text-decoration:none"><div class="o-no">5</div><b>업무보고 초안</b><span>서식 그대로 A4 1쪽</span><small>PART 6 · Claude</small></a>
+      </div>
+    </section>
+
+    <section class="sec" id="files">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow-s">Practice Files</span>
+          <h2>실습 파일</h2>
+        </div>
+        <p>강의 전에 미리 내려받아 두세요. PART 2 스킬 실습(제미나이)과 PART 6 업무보고 실습(Claude)에서 첨부해 사용합니다. (모두 교육용 가상 자료)</p>
+      </div>
+      <div class="file-sets" id="practice-files-index"></div>
+    </section>
+
+    <section class="sec" id="padlet">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow-s">Padlet</span>
+          <h2>패들렛 입장</h2>
+        </div>
+        <p>실습 결과물을 함께 공유합니다. 강의 시작 전에 입장해 주세요.</p>
+      </div>
+      <div class="inst">
+        <div class="inst-box padlet-box">
+          <div>
+            <h3>실습 결과 공유 게시판</h3>
+            <p class="role" id="padlet-note">주소는 강의 당일 안내합니다</p>
+          </div>
+          <a class="link-btn disabled" id="padlet-link" href="#" target="_blank" rel="noopener">패들렛 열기 ↗</a>
+        </div>
+        <div class="inst-box">
+          <h3>준비물</h3>
+          <p class="role">실습은 Gemini와 ChatGPT를 함께 사용합니다</p>
+          <ul>
+            <li><span>Gemini</span>구글 계정 로그인 · 스킬·캔버스·캘린더·예약 작업 (PART 2·3·5)</li>
+            <li><span>ChatGPT</span>로그인 · 이미지 생성 (PART 4)</li>
+            <li><span>Claude</span>로그인 · kordoc 플러그인 연결 (PART 6)</li>
+            <li><span>실습 파일</span>결과보고서·검토 보고서 PDF (PART 2) · 업무보고 서식 ODT (PART 6)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="library">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow-s">Prompt Library</span>
+          <h2>프롬프트 바로 찾기</h2>
+        </div>
+        <p>제목을 누르면 해당 프롬프트로 이동합니다.</p>
+      </div>
+      <div class="lib">
+        <div class="lib-tools">
+          <label class="search"><input id="lib-search" type="search" placeholder="예: 스킬, 결과보고서, 점검판, 카드, 캘린더" aria-label="프롬프트 검색"></label>
+          <div class="filters" id="lib-filters"></div>
+        </div>
+        <div id="lib-list"></div>
+      </div>
+    </section>
+
+    <section class="sec" id="guide">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow-s">How to use</span>
+          <h2>이렇게 사용하세요</h2>
+        </div>
+      </div>
+      <div class="inst">
+        <div class="inst-box">
+          <ul>
+            <li><span>01</span>PART 카드 또는 위 목록에서 필요한 프롬프트를 고릅니다.</li>
+            <li><span>02</span>파란 상자의 <b>복사</b> 버튼을 눌러 Gemini·ChatGPT에 붙여넣습니다.</li>
+            <li><span>03</span>[ ] 안의 내용은 내 업무 상황에 맞게 바꿔 씁니다.</li>
+            <li><span>04</span>강의 페이지 상단 <b>프롬프트만 보기</b>로 프롬프트만 모아 볼 수 있습니다.</li>
+          </ul>
+        </div>
+        <div class="inst-box">
+          <h3>꼭 지킬 것</h3>
+          <p class="role">AI 결과는 초안, 결론은 리더의 판단입니다</p>
+          <ul>
+            <li><span>정보 등급</span>상용 AI에는 공개 정보만 입력합니다. (N2SF: 기밀·민감·공개)</li>
+            <li><span>입력 금지</span>개인정보, 비공개 문서, 내부 검토 자료, 계정·비밀번호는 입력하지 않습니다.</li>
+            <li><span>기관 지침</span>허용 도구와 범위는 정보보안 담당자 지침을 먼저 확인합니다.</li>
+            <li><span>결과 검증</span>수치·법령·인용은 원문과 대조합니다. 최종 책임은 작성자에게 있습니다.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="contact">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow-s">Organized by</span>
+          <h2>교육 주관</h2>
+        </div>
+      </div>
+      <div class="inst">
+        <div class="inst-box org-logos">
+          <img src="images/logo-yuseong.png" alt="유성구" class="logo-yuseong">
+        </div>
+        <div class="inst-box">
+          <div class="contact">
+            <div><span class="k">교육</span>2026년 간부공무원 리더십 역량강화 교육 · 대전 유성구청</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer id="site-footer"></footer>
+<div id="toast">복사되었습니다 ✓</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script>
+initIndexPage();
+if (COURSE.padlet){
+  const a = document.getElementById('padlet-link');
+  a.href = COURSE.padlet; a.classList.remove('disabled');
+  document.getElementById('padlet-note').textContent = '버튼을 눌러 입장하세요';
+}
+</script>
+</body>
+</html>
