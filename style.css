@@ -334,3 +334,5 @@ footer strong{color:var(--text)}
 #files .file-sets{grid-template-columns:repeat(2,1fr)}
 @media (max-width:900px){#files .file-sets{grid-template-columns:1fr}}
 #practice-files-appendix .set-no{background:#667085}
+/* 첨부할 실습 파일명 강조 */
+.fname{display:inline-block;color:#c0261a;background:#fdeeec;border:1px solid #f5c2bd;border-radius:6px;padding:1px 8px;font-weight:800;word-break:break-all}
