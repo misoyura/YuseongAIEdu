@@ -328,3 +328,9 @@ footer strong{color:var(--text)}
 .cols4 ul{margin:0;padding-left:18px;font-size:15px}
 @media (max-width:760px){.cols4{grid-template-columns:1fr}.cols4 > div{border-left:0;border-top:1px solid var(--line)}.cols4 > div:first-child{border-top:0}}
 .page-session .file-sets{grid-template-columns:1fr;max-width:680px}
+/* 실습자료 / 부록 자료 구분 */
+.files-group{font-size:18px;color:var(--navy);margin:8px 0 12px;padding-left:12px;border-left:4px solid var(--navy-2)}
+.files-group small{font-size:13px;color:#667085;font-weight:500;margin-left:8px}
+#files .file-sets{grid-template-columns:repeat(2,1fr)}
+@media (max-width:900px){#files .file-sets{grid-template-columns:1fr}}
+#practice-files-appendix .set-no{background:#667085}

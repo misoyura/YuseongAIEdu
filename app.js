@@ -58,11 +58,13 @@ function decoratePrompts(){
   });
 }
 
+function partName(s){ return s.label || `PART ${s.id}`; }
+
 function renderNav(currentId){
   const nav = document.getElementById('site-nav');
   if (!nav) return;
   const tabs = SESSIONS.map(s =>
-    `<a class="nav-btn${s.id === currentId ? ' active' : ''}" href="${s.href}">PART ${s.id}</a>`).join('');
+    `<a class="nav-btn${s.id === currentId ? ' active' : ''}" href="${s.href}">${partName(s)}</a>`).join('');
   const current = SESSIONS.find(s => s.id === currentId);
   const anchors = (current ? current.anchors : []).map(a =>
     `<a class="anchor" href="${a.href}">${a.label}</a>`).join('');
@@ -117,11 +119,11 @@ function flashHash(){
 function initSessionPage(currentId){
   const s = SESSIONS.find(x => x.id === currentId);
   const eyebrow = document.querySelector('.header .eyebrow');
-  if (eyebrow && s) eyebrow.textContent = `PART ${s.id} · ${s.tool}`;
+  if (eyebrow && s) eyebrow.textContent = s.label ? `${s.label} · APPENDIX` : `PART ${s.id} · ${s.tool}`;
   decoratePrompts();
   renderPracticeFiles("practice-files-list", false);
   renderNav(currentId);
-  renderFooter(`PART ${currentId}`);
+  renderFooter(s ? partName(s) : '');
   addToTop();
   flashHash();
   window.addEventListener('hashchange', flashHash);
@@ -134,7 +136,7 @@ function renderParts(){
   grid.innerHTML = SESSIONS.map(s => `
     <a class="part-card" href="${s.href}">
       <div class="part-top">
-        <div class="part-no"><small>PART</small>0${s.id}</div>
+        <div class="part-no">${s.label ? `<small>APPENDIX</small>${s.label}` : `<small>PART</small>0${s.id}`}</div>
         <span class="tool-tag">${s.tool}</span>
       </div>
       <h3>${s.title}</h3>
@@ -156,7 +158,7 @@ function renderLibrary(){
   let part = 0;
 
   filterBox.innerHTML = `<button class="filter on" data-p="0">전체</button>` +
-    SESSIONS.map(s => `<button class="filter" data-p="${s.id}">PART ${s.id}</button>`).join('');
+    SESSIONS.map(s => `<button class="filter" data-p="${s.id}">${partName(s)}</button>`).join('');
   filterBox.querySelectorAll('.filter').forEach(b => b.onclick = () => {
     part = +b.dataset.p;
     filterBox.querySelectorAll('.filter').forEach(x => x.classList.toggle('on', x === b));
@@ -169,7 +171,7 @@ function renderLibrary(){
     const html = SESSIONS.filter(s => !part || s.id === part).map(s => {
       const items = s.prompts.filter(p => !q || (p.label + ' ' + p.id + ' ' + s.tool).toLowerCase().includes(q));
       if (!items.length) return '';
-      return `<div class="lib-group"><h4>PART ${s.id} · ${s.tool}</h4>` + items.map(p => `
+      return `<div class="lib-group"><h4>${partName(s)} · ${s.tool}</h4>` + items.map(p => `
         <a class="lib-item" href="${s.href}#${p.id}">
           <span class="pno">${p.id.toUpperCase().replace(/^P/, '')}</span>
           <span class="pl">${p.label}</span>
@@ -188,6 +190,7 @@ function initIndexPage(){
   if (t) t.textContent = total;
   renderParts();
   renderPracticeFiles("practice-files-index", true);
+  renderPracticeFiles("practice-files-appendix", true);
   renderLibrary();
   renderFooter();
   addToTop();
@@ -199,13 +202,14 @@ function renderPracticeFiles(containerId, withLink){
   if (!box || typeof PRACTICE_FILES === 'undefined') return;
   // 강의 페이지에서는 <div ... data-sets="1"> 로 필요한 세트만 표시
   const only = (box.dataset.sets || '').split(',').filter(Boolean).map(Number);
-  const sets = PRACTICE_FILES.sets.filter(s => !only.length || only.includes(s.no));
+  const group = box.dataset.group || '';
+  const sets = PRACTICE_FILES.sets.filter(s => (!only.length || only.includes(s.no)) && (!group || s.group === group));
   box.innerHTML = sets.map(set => `
     <div class="file-set">
       <div class="file-set-head">
         <span class="set-no">${set.no}</span>
         <b>${set.title}</b>
-        ${withLink && set.anchor ? `<a class="set-link" href="${set.anchor}">PART ${set.part}에서 사용 →</a>` : ''}
+        ${withLink && set.anchor ? `<a class="set-link" href="${set.anchor}">${set.where}에서 사용 →</a>` : ''}
       </div>
       ${set.files.map(f => `
         <a class="file-row" href="${f.href}" download="${f.name}">

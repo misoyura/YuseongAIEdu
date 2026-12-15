@@ -8,7 +8,7 @@ const COURSE = {
   org: "대전 유성구청",
   date: "2026. 12. 18.(금)",
   orgs: "대전광역시 유성구청",
-  padlet: "",          // 패들렛 주소 확정 후 입력 (예: "https://padlet.com/...")
+  padlet: "https://bit.ly/p_aiclass1218",
 };
 
 const SESSIONS = [
@@ -33,17 +33,18 @@ const SESSIONS = [
     id: 2,
     tool: "Gemini 스킬",
     title: "리더 업무 스킬 제작과 활용",
-    desc: "공공기관 AI 활용 원칙과 프롬프트 4요소를 익히고, 결과보고서 검토·결재 전 검토 작업을 ‘스킬’로 저장해 다른 문서에 바로 적용합니다.",
+    desc: "공공기관 AI 활용 원칙과 프롬프트 4요소를 익히고, 결과보고서 검토 작업을 ‘스킬’로 저장해 구민 체육대회·청년 취업역량 강화사업 결과보고서에 반복 적용합니다.",
     href: "session_2.html",
     anchors: [
       { href: "#rules", label: "AI 활용 원칙" },
-      { href: "#privacy", label: "개인정보 설정" },
       { href: "#four", label: "프롬프트 4요소" },
       { href: "#meta", label: "개선형 메타프롬프트" },
       { href: "#skill", label: "프롬프트 vs 스킬" },
-      { href: "#skill1", label: "실습 1 · 문서 검토" },
+      { href: "#order", label: "제작 순서·시나리오" },
+      { href: "#skill1", label: "실습 1-1·1-2" },
       { href: "#skill-save", label: "스킬 저장·불러오기" },
-      { href: "#skill2", label: "실습 2 · 결재 전 검토" },
+      { href: "#apply", label: "실습 1-3 적용" },
+      { href: "#youth", label: "실습 1-4 청년정책" },
       { href: "#summary", label: "핵심 정리" },
     ],
     prompts: [
@@ -56,10 +57,10 @@ const SESSIONS = [
       { id: "p2-07", label: "실습 1-2 · 진행한 작업을 스킬로 저장 (결과보고서검토)" },
       { id: "p2-08", label: "실습 1-2 · 추가 요청 — 스킬 생성" },
       { id: "p2-09", label: "실습 1-3 · 다른 결과보고서에 스킬 적용" },
-      { id: "p2-10", label: "실습 2-1 · 검토 보고서로 결재 전 검토 진행" },
-      { id: "p2-11", label: "실습 2-2 · 진행한 작업을 스킬로 저장 (결재전검토)" },
-      { id: "p2-12", label: "실습 2-2 · 추가 요청 — 스킬 생성" },
-      { id: "p2-13", label: "실습 2-3 · 다른 검토 보고서에 스킬 적용" },
+      { id: "p2-10", label: "실습 1-3 결과 예시 (가상)", example: true },
+      { id: "p2-11", label: "실습 1-4 · 청년정책 결과보고서 검토" },
+      { id: "p2-12", label: "실습 1-4 · 이어서 — 확대 시 보완할 점 3가지" },
+      { id: "p2-13", label: "실습 1-4 결과 예시 (가상)", example: true },
     ],
   },
   {
@@ -107,28 +108,26 @@ const SESSIONS = [
     id: 5,
     tool: "Gemini 캘린더 · 예약",
     title: "일정 관리와 반복 업무 자동화",
-    desc: "안내문의 일정을 말로 Google 캘린더에 등록하고, 아침 일정 브리핑·행사 전날 알림·주간 정책 동향을 예약 작업으로 맡깁니다.",
+    desc: "안내문의 일정을 말로 Google 캘린더에 등록하고, 매일 아침 일정 브리핑을 예약 작업으로 맡깁니다. (행사 전날 알림·주간 정책 동향은 부록)",
     href: "session_5.html",
     anchors: [
       { href: "#connect", label: "캘린더 연결" },
       { href: "#calendar", label: "실습 5-1 일정 등록" },
       { href: "#schedule", label: "예약 작업이란" },
-      { href: "#routine", label: "실습 5-2~5-4" },
+      { href: "#routine", label: "실습 5-2 아침 브리핑" },
       { href: "#manage", label: "예약 관리" },
-      { href: "#wrap", label: "마무리" },
+      { href: "#summary", label: "핵심 정리" },
     ],
     prompts: [
       { id: "p5-01", label: "실습 5-1 · 안내문 일정 캘린더 등록" },
       { id: "p5-02", label: "실습 5-2 · 매일 아침 일정 브리핑" },
-      { id: "p5-03", label: "실습 5-3 · 행사 전날 준비 알림" },
-      { id: "p5-04", label: "실습 5-4 · 주간 정책 동향 브리핑" },
     ],
   },
   {
     id: 6,
     tool: "Claude · kordoc",
     title: "Claude로 업무보고 만들기",
-    desc: "서식 하나, 프롬프트 하나로 A4 1쪽 보고서 초안까지 — kordoc 플러그인을 연결하고, 유성구 업무보고 서식에 맞춘 초안을 만들어 확인합니다.",
+    desc: "서식 하나, 프롬프트 하나로 A4 1쪽 보고서 초안까지 — kordoc 플러그인을 연결하고, 업무보고 서식에 맞춘 초안을 만들어 확인합니다. 오늘 배운 내용 정리와 Q&A로 마무리합니다.",
     href: "session_6.html",
     anchors: [
       { href: "#kordoc", label: "kordoc이란" },
@@ -138,33 +137,58 @@ const SESSIONS = [
       { href: "#practice", label: "실습 6-1" },
       { href: "#result", label: "결과 예시" },
       { href: "#check", label: "결과 확인" },
+      { href: "#summary", label: "핵심 정리" },
+      { href: "#wrap", label: "마무리" },
     ],
     prompts: [
       { id: "p6-01", label: "실습 6-1 · 업무보고 작성 요청 (서식 첨부)" },
       { id: "p6-02", label: "고칠 곳만 다시 요청 — 가장 유용한 한 문장" },
     ],
   },
+  {
+    id: 7,
+    label: "부록",
+    tool: "더 해 보는 실습",
+    title: "부록 · 더 해 보는 실습",
+    desc: "의사결정 지원 스킬(결재전검토)을 만들어 검토 보고서에 적용하고, 행사 전날 준비 알림·주간 정책 동향 브리핑을 예약 작업으로 추가합니다.",
+    href: "appendix.html",
+    anchors: [
+      { href: "#skill2", label: "실습 2 · 결재 전 검토" },
+      { href: "#skill2-apply", label: "실습 2-3 적용" },
+      { href: "#routine", label: "실습 5-3·5-4 예약" },
+      { href: "#minutes", label: "참고 · 회의록" },
+    ],
+    prompts: [
+      { id: "a2-01", label: "실습 2-1 · 검토 보고서로 결재 전 검토 진행" },
+      { id: "a2-02", label: "실습 2-2 · 진행한 작업을 스킬로 저장 (결재전검토)" },
+      { id: "a2-03", label: "실습 2-2 · 추가 요청 — 스킬 생성" },
+      { id: "a2-04", label: "실습 2-3 · 다른 검토 보고서에 스킬 적용" },
+      { id: "a5-03", label: "실습 5-3 · 행사 전날 준비 알림" },
+      { id: "a5-04", label: "실습 5-4 · 주간 정책 동향 브리핑" },
+    ],
+  },
 ];
 
-// 실습 파일 — 첫 화면 '실습 파일' 칸과 PART 2 실습 위치에 함께 표시됩니다.
-// 파일은 files/ 폴더에 두고, 받을 때는 name(한글 파일명)으로 저장됩니다.
+// 실습 파일 — group "main"은 '실습자료', "appendix"는 '부록 자료'로 나뉘어 표시됩니다.
+// 파일은 files/ 폴더에 두고, 받을 때는 name(원본 한글 파일명)으로 저장됩니다.
 const PRACTICE_FILES = {
   sets: [
-    { no: 1, part: 2, anchor: "session_2.html#skill1", title: "실습 1 · 문서 검토 스킬 (결과보고서)", files: [
-      { name: "1차시_실습1_가을문화축제_결과보고서.pdf", href: "files/p1_festival_result_report.pdf", type: "작업 문서 · 실습 1-1·1-2 · 184KB" },
-      { name: "1차시_실습1_구민체육대회_결과보고서.pdf", href: "files/p1_sports_result_report.pdf", type: "스킬 적용 문서 · 실습 1-3 · 156KB" },
+    { no: 1, group: "main", where: "PART 2", anchor: "session_2.html#skill1", title: "실습 1 · 문서 검토 스킬 (결과보고서)", files: [
+      { name: "실습1-1가을문화축제_결과보고서.pdf", href: "files/p1_festival_result_report.pdf", type: "작업 문서 · 실습 1-1·1-2 · 184KB" },
+      { name: "실습1-3구민체육대회_결과보고서.pdf", href: "files/p1_sports_result_report.pdf", type: "스킬 적용 문서 ① · 실습 1-3 · 156KB" },
+      { name: "실습1-4청년취업역량강화사업_결과보고서.docx", href: "files/p1_youth_result_report.docx", type: "스킬 적용 문서 ② · 실습 1-4 · DOCX 37KB", ext: "DOCX" },
     ]},
-    { no: 2, part: 2, anchor: "session_2.html#skill2", title: "실습 2 · 의사결정 지원 스킬 (검토 보고서)", files: [
-      { name: "1차시_실습2_가을문화축제_개최규모_검토보고서.pdf", href: "files/p2_festival_scale_review.pdf", type: "작업 문서 · 실습 2-1·2-2 · 170KB" },
-      { name: "1차시_실습2_구민체육대회_개최방식_검토보고서.pdf", href: "files/p2_sports_method_review.pdf", type: "스킬 적용 문서 · 실습 2-3 · 148KB" },
+    { no: 2, group: "main", where: "PART 6", anchor: "session_6.html#practice", title: "실습 6 · 업무보고 서식 (Claude)", files: [
+      { name: "실습6-1업무보고(서식).odt", href: "files/p6_report_form.odt", type: "실습 6-1 첨부 서식 · ODT 13KB", ext: "ODT" },
+      { name: "결과6-1업무보고(결과).odt", href: "files/p6_report_result.odt", type: "결과 예시 · 공무원 정년연장 · ODT 13KB", ext: "ODT" },
     ]},
-    { no: 3, part: 6, anchor: "session_6.html#practice", title: "실습 6 · 유성구 업무보고 서식 (Claude)", files: [
-      { name: "(유성구) 업무보고(서식).odt", href: "files/p6_report_form.odt", type: "실습 6-1 첨부 서식 · ODT 13KB", ext: "ODT" },
-      { name: "(유성구) 업무보고(결과).odt", href: "files/p6_report_result.odt", type: "결과 예시 · 공무원 정년연장 · ODT 13KB", ext: "ODT" },
+    { no: 3, group: "appendix", where: "부록", anchor: "appendix.html#skill2", title: "부록 실습 2 · 의사결정 지원 스킬 (검토 보고서)", files: [
+      { name: "부록_실습2_가을문화축제_개최규모_검토보고서.pdf", href: "files/p2_festival_scale_review.pdf", type: "작업 문서 · 실습 2-1·2-2 · 170KB" },
+      { name: "부록_실습2_구민체육대회_개최방식_검토보고서.pdf", href: "files/p2_sports_method_review.pdf", type: "스킬 적용 문서 · 실습 2-3 · 148KB" },
     ]},
-    { no: 4, title: "참고 자료 · 행사 준비 회의록", files: [
-      { name: "1차시_실습3_가을문화축제_준비회의록.pdf", href: "files/p3_festival_meeting_minutes.pdf", type: "교육용 가상 자료 · 94KB" },
-      { name: "1차시_실습3_구민체육대회_준비회의록.pdf", href: "files/p3_sports_meeting_minutes.pdf", type: "교육용 가상 자료 · 87KB" },
+    { no: 4, group: "appendix", where: "부록", anchor: "appendix.html#minutes", title: "부록 참고 자료 · 행사 준비 회의록", files: [
+      { name: "부록_실습3_가을문화축제_준비회의록.pdf", href: "files/p3_festival_meeting_minutes.pdf", type: "교육용 가상 자료 · 94KB" },
+      { name: "부록_실습3_구민체육대회_준비회의록.pdf", href: "files/p3_sports_meeting_minutes.pdf", type: "교육용 가상 자료 · 87KB" },
     ]},
   ],
 };
