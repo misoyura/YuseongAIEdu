@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>실습 프롬프트 모음 · 유성구청 생성형 AI 실습</title>
+<meta name="description" content="유성구청 간부공무원 생성형 AI 실습 프롬프트 27개와 실습자료">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{--blue:#036EB8;--deep:#035a97;--red:#c0261a;--ink:#14263a;--muted:#55657a;--line:#d5e0eb;--bg:#f3f7fb}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Pretendard,'Malgun Gothic',sans-serif;word-break:keep-all}
+.wrap{max-width:920px;margin:0 auto;padding:0 20px}
+header{background:#fff;padding:22px 0 20px}
+header img{height:36px;display:block;margin-bottom:16px}
+h1{font-size:30px;line-height:1.3;margin:0;font-weight:800}
+header p{margin:6px 0 0;color:var(--muted)}
+nav{position:sticky;top:0;z-index:5;background:var(--deep)}
+nav .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;color:#fff;text-decoration:none;font-weight:600;font-size:16px;padding:14px 13px;border-bottom:3px solid transparent}
+nav a:hover,nav a.on{background:var(--blue);border-color:#fff}
+section{padding-top:36px}
+h2{font-size:23px;line-height:1.4;margin:0 0 14px;font-weight:800}
+h2 span{color:var(--blue);margin-right:8px}
+.p{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:16px;overflow:hidden}
+.p.done{border-color:var(--blue)}
+.top{display:flex;align-items:center;gap:14px;padding:12px 14px 12px 18px;border-bottom:1px solid var(--line)}
+.no{font-size:25px;font-weight:800;color:var(--blue);line-height:1;font-variant-numeric:tabular-nums}
+h3{flex:1;font-size:17px;line-height:1.4;margin:0;font-weight:700}
+h3 small{display:block;font-size:14.5px;font-weight:500;color:var(--muted)}
+button{flex:none;min-width:104px;min-height:46px;border:0;border-radius:8px;background:var(--blue);color:#fff;font:700 17px Pretendard,'Malgun Gothic',sans-serif;cursor:pointer}
+button:hover{background:var(--deep)}
+button.ok{background:#1d7a4c}
+pre{margin:0;padding:16px 18px 18px;font:inherit;white-space:pre-wrap;overflow-wrap:anywhere}
+.at{display:block;padding:10px 18px;background:#fdf1ef;color:var(--red);font-weight:700;font-size:15.5px;text-decoration:none;overflow-wrap:anywhere}
+.at:hover,.f:hover{text-decoration:underline}
+:focus-visible{outline:3px solid #f2a33a;outline-offset:2px}
+.files{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.box{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.box b{font-size:18px}
+.zip{display:block;text-align:center;background:var(--blue);color:#fff;text-decoration:none;font-weight:700;border-radius:8px;padding:11px;margin:10px 0 8px}
+.zip:hover{background:var(--deep)}
+.f{display:block;padding:9px 0;border-top:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:15.5px;line-height:1.45;overflow-wrap:anywhere}
+.f:first-of-type{border-top:0}
+footer{padding:34px 0 48px;color:var(--muted);font-size:14.5px}
+@media(max-width:640px){.files{grid-template-columns:1fr}h1{font-size:25px}.top{gap:10px;padding-left:14px}button{min-width:78px}pre,.at{padding-left:14px;padding-right:14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<img src="../images/logo-yuseong.png" alt="유성구">
+<h1>실습 프롬프트 모음</h1>
+<p>교안의 프롬프트 번호와 같습니다. 복사 버튼을 누르고 AI 입력창에 붙여넣으세요.</p>
+</div></header>
+<nav aria-label="바로가기"><div class="wrap">
+<a href="#files">실습자료</a><a href="#part2">스킬</a><a href="#part3">업무보고</a><a href="#part4">웹앱</a><a href="#part5">일정·예약</a><a href="#part6">이미지</a><a href="#appendix">부록</a>
+</div></nav>
+<main class="wrap">
+
+<section id="files"><h2>실습자료 내려받기</h2>
+<div class="files">
+<div class="box"><b>강의 실습자료</b>
+<a class="zip" href="../files/class_files.zip" download="강의실습자료.zip">전체 받기 (ZIP)</a>
+<a class="f" href="../files/p1_festival_result_report.pdf" download="실습1-1가을문화축제_결과보고서.pdf">실습1-1가을문화축제_결과보고서.pdf ↓</a>
+<a class="f" href="../files/p1_sports_result_report.pdf" download="실습1-3구민체육대회_결과보고서.pdf">실습1-3구민체육대회_결과보고서.pdf ↓</a>
+<a class="f" href="../files/p1_youth_result_report.docx" download="실습1-4청년취업역량강화사업_결과보고서.docx">실습1-4청년취업역량강화사업_결과보고서.docx ↓</a>
+<a class="f" href="../files/mission_festival_minutes.docx" download="미션_가을문화축제_준비회의록.docx">미션_가을문화축제_준비회의록.docx ↓</a>
+<a class="f" href="../files/p6_report_form.odt" download="실습3-1업무보고서식.odt">실습3-1업무보고서식.odt ↓</a>
+</div>
+<div class="box"><b>부록 실습자료</b>
+<a class="zip" href="../files/appendix_files.zip" download="부록실습자료.zip">전체 받기 (ZIP)</a>
+<a class="f" href="../files/p2_festival_scale_review.pdf" download="부록_실습2_가을문화축제_개최규모_검토보고서.pdf">부록_실습2_가을문화축제_개최규모_검토보고서.pdf ↓</a>
+<a class="f" href="../files/p2_sports_method_review.pdf" download="부록_실습2_구민체육대회_개최방식_검토보고서.pdf">부록_실습2_구민체육대회_개최방식_검토보고서.pdf ↓</a>
+<a class="f" href="../files/p3_festival_meeting_minutes.pdf" download="부록_실습3_가을문화축제_준비회의록.pdf">부록_실습3_가을문화축제_준비회의록.pdf ↓</a>
+<a class="f" href="../files/p3_sports_meeting_minutes.pdf" download="부록_실습3_구민체육대회_준비회의록.pdf">부록_실습3_구민체육대회_준비회의록.pdf ↓</a>
+</div>
+</div></section>
+
+<section id="part2"><h2><span>PART 2</span>리더 업무 스킬</h2>
+<article class="p" id="p01"><div class="top"><span class="no">01</span><h3>메타프롬프트 · 기본<small>[ ] 안만 내 업무로 바꿔 쓰세요</small></h3><button type="button" aria-label="프롬프트 01 복사">복사</button></div>
+<pre>[연말 직원 간담회 인사말 써 줘]
+위 프롬프트를 프롬프트 엔지니어링 기법으로 개선해서 코드블록으로 줘.</pre></article>
+<article class="p" id="p02"><div class="top"><span class="no">02</span><h3>메타프롬프트 · 더 쉽게<small>[ ] 안만 내 업무로 바꿔 쓰세요</small></h3><button type="button" aria-label="프롬프트 02 복사">복사</button></div>
+<pre>[연말 직원 간담회 인사말 써 줘]
+위 프롬프트를 개선해서 코드블록으로 줘.</pre></article>
+<article class="p" id="p03"><div class="top"><span class="no">03</span><h3>실습 1-1. 결과보고서 검토<small>파일 첨부 후 입력</small></h3><button type="button" aria-label="프롬프트 03 복사">복사</button></div>
+<a class="at" href="../files/p1_festival_result_report.pdf" download="실습1-1가을문화축제_결과보고서.pdf">첨부할 파일: 실습1-1가을문화축제_결과보고서.pdf ↓</a>
+<pre>첨부한 결과보고서를 아래 기준으로 검토해줘.
+
+[검토 기준]
+1. 개요: 기간·장소·대상·주관 부서 기재 여부
+2. 추진 실적: 수치의 집계 근거
+3. 예산: 편성액·집행액·집행률
+4. 성과: 비교 수치 유무
+5. 문제점: 개선 방안과 향후 계획 반영 여부
+6. 표기: 오탈자, 띄어쓰기, 날짜·요일
+
+[출력 형식]
+핵심 요약 3줄 / 검토 결과 표 / 오탈자 목록 / 보고자 질문 3개
+
+보고서에 없는 내용은 '확인 필요'로 표시해줘.</pre></article>
+<article class="p" id="p04"><div class="top"><span class="no">04</span><h3>실습 1-2. 스킬로 저장<small>같은 채팅에 입력</small></h3><button type="button" aria-label="프롬프트 04 복사">복사</button></div>
+<pre>스킬 이름: 결과보고서검토
+
+방금 진행한 작업을 스킬로 저장하려고 해.
+문서 내용은 빼고 작업 기준·출력 형식·규칙만 담아 지침으로 정리해서 코드블록으로 보여줘.</pre></article>
+<article class="p" id="p05"><div class="top"><span class="no">05</span><h3>실습 1-2. 스킬 생성 추가 요청<small>이어서 같은 채팅에 입력</small></h3><button type="button" aria-label="프롬프트 05 복사">복사</button></div>
+<pre>위의 지침을 '결과보고서검토' 스킬의 지침 부분에 넣어서 스킬을 생성해줘.</pre></article>
+<article class="p" id="p06"><div class="top"><span class="no">06</span><h3>실습 1-3. 구민 체육대회에 스킬 적용<small>새 채팅에서 @결과보고서검토 선택, 파일 첨부 후 입력</small></h3><button type="button" aria-label="프롬프트 06 복사">복사</button></div>
+<a class="at" href="../files/p1_sports_result_report.pdf" download="실습1-3구민체육대회_결과보고서.pdf">첨부할 파일: 실습1-3구민체육대회_결과보고서.pdf ↓</a>
+<pre>첨부한 결과보고서를 검토해줘.</pre></article>
+<article class="p" id="p07"><div class="top"><span class="no">07</span><h3>실습 1-4. 청년정책 보고서에 스킬 적용<small>새 채팅에서 @결과보고서검토 선택, 파일 첨부 후 입력</small></h3><button type="button" aria-label="프롬프트 07 복사">복사</button></div>
+<a class="at" href="../files/p1_youth_result_report.docx" download="실습1-4청년취업역량강화사업_결과보고서.docx">첨부할 파일: 실습1-4청년취업역량강화사업_결과보고서.docx ↓</a>
+<pre>첨부한 결과보고서를 검토해줘.</pre></article>
+<article class="p" id="p08"><div class="top"><span class="no">08</span><h3>실습 1-4. 추가 질문<small>이어서 같은 채팅에 입력</small></h3><button type="button" aria-label="프롬프트 08 복사">복사</button></div>
+<pre>이 사업을 내년에 확대한다면 보완할 점 3가지를 알려줘.</pre></article>
+<article class="p" id="p09"><div class="top"><span class="no">09</span><h3>미션 ① 오탈자 찾기<small>파일 첨부 후 입력</small></h3><button type="button" aria-label="프롬프트 09 복사">복사</button></div>
+<a class="at" href="../files/mission_festival_minutes.docx" download="미션_가을문화축제_준비회의록.docx">첨부할 파일: 미션_가을문화축제_준비회의록.docx ↓</a>
+<pre>첨부한 문서의 오탈자를 모두 찾아서 아래 표로 정리해줘.
+[표 형식] 번호 / 페이지 / 원래 표기 / 바르게 고친 표기 / 고친 이유
+- 맞춤법, 띄어쓰기, 날짜와 요일 오류를 모두 확인할 것
+- 페이지는 문서의 쪽 번호로 적고, 표 아래에 오탈자 총 개수를 적을 것
+- 확실하지 않은 것은 '확인 필요'로 표시할 것</pre></article>
+<article class="p" id="p10"><div class="top"><span class="no">10</span><h3>미션 ② 스킬로 저장<small>같은 채팅에 입력</small></h3><button type="button" aria-label="프롬프트 10 복사">복사</button></div>
+<pre>스킬 이름: 오탈자검토
+방금 진행한 작업을 스킬로 저장하려고 해. 문서 내용은 빼고 작업 기준·출력 형식·규칙만 담아 지침으로 정리하고, 그 지침으로 '오탈자검토' 스킬을 생성해줘.</pre></article>
+</section>
+
+<section id="part3"><h2><span>PART 3</span>Claude로 업무보고 만들기</h2>
+<article class="p" id="p11"><div class="top"><span class="no">11</span><h3>실습 3-1. 업무보고 작성<small>Claude에 서식 첨부 후 입력 · 「 」 안의 주제만 바꿔 쓰세요</small></h3><button type="button" aria-label="프롬프트 11 복사">복사</button></div>
+<a class="at" href="../files/p6_report_form.odt" download="실습3-1업무보고서식.odt">첨부할 파일: 실습3-1업무보고서식.odt ↓</a>
+<pre>첨부한 업무보고 서식에 맞춰 「공무원 정년연장」 보고서를 작성해 줘.
+
+- 서식의 순서와 기호를 맞춰서 쓰고, 내용은 주제에 맞게 자유롭게 채울 것
+- A4 1쪽 안에 들어가게 할 것. 넘치면 글자 크기는 그대로 두고 내용을 줄일 것
+- 핵심 내용 하나는 서식의 표에 정리해서 한눈에 비교되게 할 것(연도별 비교 등)
+- 개조식으로 쓰고(~함, ~예정), 보고날짜는 오늘 날짜를 기재할 것
+- 최신 사실을 근거로 쓰고, 확실하지 않은 숫자는 쓰지 말 것</pre></article>
+</section>
+
+<section id="part4"><h2><span>PART 4</span>업무 웹앱 만들기</h2>
+<article class="p" id="p12"><div class="top"><span class="no">12</span><h3>실습 4-1. 행사 준비 D-day 점검판<small>Gemini 도구에서 캔버스 선택 후 입력</small></h3><button type="button" aria-label="프롬프트 12 복사">복사</button></div>
+<pre>행사 준비 상황을 한눈에 보는 'D-day 점검판' 웹앱을 만들어줘.
+
+[입력] 행사명, 행사 날짜
+[화면] 맨 위에 행사명과 D-day를 크게 표시
+[점검 목록] 준비 항목을 추가·삭제하고, 완료하면 체크
+[진행률] 완료 비율을 막대그래프와 %로 표시
+[디자인] 흰 바탕, 큰 글씨, 휴대폰에서도 보기 좋게
+[예시 데이터] 행사명: 2027 OO구 가을 문화축제 / 날짜: 2027-10-08
+항목: 안전관리 계획 수립, 임시 주차장 확보, 부스 배치도 확정, 홍보물 제작, 자원봉사자 모집</pre></article>
+<article class="p" id="p13"><div class="top"><span class="no">13</span><h3>실습 4-2. 담당 부서 칸 추가<small>같은 대화창에 입력</small></h3><button type="button" aria-label="프롬프트 13 복사">복사</button></div>
+<pre>각 항목 옆에 담당 부서를 적는 칸을 추가해줘.</pre></article>
+<article class="p" id="p14"><div class="top"><span class="no">14</span><h3>실습 4-2. 완료 항목 정리<small>같은 대화창에 입력</small></h3><button type="button" aria-label="프롬프트 14 복사">복사</button></div>
+<pre>완료한 항목은 회색으로 바꾸고 목록 맨 아래로 보내줘.</pre></article>
+<article class="p" id="p15"><div class="top"><span class="no">15</span><h3>실습 4-2. 마감 임박 강조<small>같은 대화창에 입력</small></h3><button type="button" aria-label="프롬프트 15 복사">복사</button></div>
+<pre>D-day가 7일 이하로 남으면 숫자를 빨간색으로 강조해줘.</pre></article>
+<article class="p" id="p16"><div class="top"><span class="no">16</span><h3>실습 4-2. 유성구 색상 적용<small>같은 대화창에 입력</small></h3><button type="button" aria-label="프롬프트 16 복사">복사</button></div>
+<pre>색상을 진청색(#036EB8)과 금적색(#E52D1F) 중심으로 바꿔줘.</pre></article>
+</section>
+
+<section id="part5"><h2><span>PART 5</span>일정 관리와 예약 작업</h2>
+<article class="p" id="p17"><div class="top"><span class="no">17</span><h3>실습 5-1. 안내문 일정 캘린더 등록<small>새 채팅에 입력</small></h3><button type="button" aria-label="프롬프트 17 복사">복사</button></div>
+<pre>아래 안내문의 일정을 내 Google 캘린더에 등록해줘.
+등록 전에 제목·날짜·시간·장소를 표로 보여 주고 확인을 받아줘.
+같은 시간에 잡힌 일정이 있으면 알려줘.
+
+[교육용 가상 안내문] 2027 OO구 가을 문화축제 준비 일정 안내
+- 축제 준비 2차 회의: 2027. 2. 9.(화) 14:00~15:00, 소회의실
+- 축제 행사장 현장 답사: 2027. 2. 19.(금) 10:00~11:30, OO공원</pre></article>
+<article class="p" id="p18"><div class="top"><span class="no">18</span><h3>실습 5-2. 매일 아침 일정 브리핑<small>예약 작업</small></h3><button type="button" aria-label="프롬프트 18 복사">복사</button></div>
+<pre>매일 아침 7시 30분에 오늘 일정을 시간순으로 정리해줘.
+이동이 필요한 일정과 빈 시간도 표시해줘.</pre></article>
+</section>
+
+<section id="part6"><h2><span>PART 6</span>크리스마스 이미지 만들기</h2>
+<article class="p" id="p19"><div class="top"><span class="no">19</span><h3>실습 6-1. 페이퍼 아트 카드<small>Gemini에 입력</small></h3><button type="button" aria-label="프롬프트 19 복사">복사</button></div>
+<pre>세로 2:3 고화질 크리스마스 카드.
+핸드메이드 Torn Paper Art + Layered Paper Cut Art 스타일.
+아이보리 한지 찢김 레이어와 샴페인골드 금박 단면.
+좌상단에 버건디 종이 리본·홀리잎·붉은 열매.
+중앙에 금박 캘리그래피 'Merry Christmas', 금빛 별과 눈송이.
+하단에 순록 썰매를 탄 산타, 눈 덮인 트리 2개, 오두막, 선물 2개.
+종이 섬유 질감·입체 레이어·부드러운 그림자·따뜻한 조명.
+색상: 딥레드·아이보리·딥그린·샴페인골드.
+다른 글자·과한 반짝임·플라스틱 질감·오타 금지.</pre></article>
+<article class="p" id="p20"><div class="top"><span class="no">20</span><h3>실습 6-2. 카드 움짤(GIF)<small>카드를 만든 채팅에 이어서 입력</small></h3><button type="button" aria-label="프롬프트 20 복사">복사</button></div>
+<pre>이 크리스마스 카드를 세로 2:3, 4프레임 고화질 GIF로 만들어줘.
+페이퍼 아트 질감과 'Merry Christmas' 금박 문구는 그대로 유지해줘.
+산타는 웃으며 손을 흔들고, 순록은 달리고, 별과 눈송이는 반짝이고, 눈은 천천히 내리게 해줘.
+4프레임이 자연스럽게 이어지며 무한 반복되는 GIF로 완성해줘.</pre></article>
+<article class="p" id="p21"><div class="top"><span class="no">21</span><h3>실습 6-3. 크리스마스 스티커 4종<small>Gemini에 입력</small></h3><button type="button" aria-label="프롬프트 21 복사">복사</button></div>
+<pre>크리스마스 인사 스티커 4개를 한 장에 만들어줘.
+
+[캐릭터] 산타, 크리스마스트리, 눈사람, 선물 상자
+[문구] 메리 크리스마스 / 수고하셨습니다 / 새해 복 많이 받으세요 / 감사합니다
+[스타일] 디즈니·픽사풍의 귀여운 3D 캐릭터, 둥글고 통통한 형태, 두꺼운 흰색 테두리의 다이컷 스티커
+[색감] 버건디 · 딥그린 · 골드, 따뜻한 분위기, 반짝이는 별과 눈송이 장식
+[배치] 2×2 배치, 스티커 사이 여백 넉넉하게
+[배경] 투명 배경 (어려우면 흰색 배경)
+[글자] 한글이 깨지지 않게 크고 또렷하게</pre></article>
+</section>
+
+<section id="appendix"><h2><span>부록</span>더 해 보는 실습</h2>
+<article class="p" id="p22"><div class="top"><span class="no">22</span><h3>실습 2-1. 결재 전 검토<small>파일 첨부 후 입력</small></h3><button type="button" aria-label="프롬프트 22 복사">복사</button></div>
+<a class="at" href="../files/p2_festival_scale_review.pdf" download="부록_실습2_가을문화축제_개최규모_검토보고서.pdf">첨부할 파일: 부록_실습2_가을문화축제_개최규모_검토보고서.pdf ↓</a>
+<pre>첨부한 검토 보고서로 결재 전 판단 자료를 정리해줘.
+
+1. 대안 비교: 효과·예산·주민 영향·추진 난이도 비교표
+2. 위험 분석: 대안별 위험 요인과 대응 방안
+3. 판단 기준: 우선순위와 그 이유
+4. 결재 전 질문: 보고자에게 확인할 질문 5개
+
+보고서에 없는 내용은 '확인 필요'로 표시해줘.</pre></article>
+<article class="p" id="p23"><div class="top"><span class="no">23</span><h3>실습 2-2. 스킬로 저장<small>같은 채팅에 입력</small></h3><button type="button" aria-label="프롬프트 23 복사">복사</button></div>
+<pre>스킬 이름: 결재전검토
+
+방금 진행한 작업을 스킬로 저장하려고 해.
+문서 내용은 빼고 작업 기준·출력 형식·규칙만 담아 지침으로 정리해서 코드블록으로 보여줘.</pre></article>
+<article class="p" id="p24"><div class="top"><span class="no">24</span><h3>실습 2-2. 스킬 생성 추가 요청<small>이어서 같은 채팅에 입력</small></h3><button type="button" aria-label="프롬프트 24 복사">복사</button></div>
+<pre>위의 지침을 '결재전검토' 스킬의 지침 부분에 넣어서 스킬을 생성해줘.</pre></article>
+<article class="p" id="p25"><div class="top"><span class="no">25</span><h3>실습 2-3. 구민 체육대회에 스킬 적용<small>새 채팅에서 @결재전검토 선택, 파일 첨부 후 입력</small></h3><button type="button" aria-label="프롬프트 25 복사">복사</button></div>
+<a class="at" href="../files/p2_sports_method_review.pdf" download="부록_실습2_구민체육대회_개최방식_검토보고서.pdf">첨부할 파일: 부록_실습2_구민체육대회_개최방식_검토보고서.pdf ↓</a>
+<pre>첨부한 검토 보고서로 결재 전 판단 자료를 정리해줘.</pre></article>
+<article class="p" id="p26"><div class="top"><span class="no">26</span><h3>실습 5-3. 행사 전날 준비 알림<small>예약 작업</small></h3><button type="button" aria-label="프롬프트 26 복사">복사</button></div>
+<pre>제목에 '축제' 또는 '행사'가 들어간 일정은 전날 오후 4시에 준비물, 점검 사항, 담당자를 정리해서 알려줘.</pre></article>
+<article class="p" id="p27"><div class="top"><span class="no">27</span><h3>실습 5-4. 주간 정책 동향 브리핑<small>예약 작업</small></h3><button type="button" aria-label="프롬프트 27 복사">복사</button></div>
+<pre>매주 월요일 오전 8시 30분에 지난주 행정안전부·대전광역시의 지방행정 정책 동향 5건을 출처 링크와 함께 요약해줘.
+출처가 없는 내용은 넣지 마.</pre></article>
+</section>
+
+</main>
+<footer><div class="wrap">2026년 간부공무원 리더십 역량강화 교육 · 대전 유성구청 · 2026. 12. 18.(금)<br>실습자료는 모두 교육용 가상 자료입니다.</div></footer>
+<script>
+document.querySelectorAll('.p button').forEach(function(b){
+  b.onclick = async function(){
+    var card = b.closest('.p'), pre = card.querySelector('pre'), ok = true;
+    try { await navigator.clipboard.writeText(pre.textContent.trim()); }
+    catch(e){
+      // 클립보드 권한이 막힌 브라우저용
+      var t = document.createElement('textarea');
+      t.value = pre.textContent.trim(); t.style.cssText = 'position:fixed;top:0;opacity:0';
+      document.body.append(t); t.select(); ok = document.execCommand('copy'); t.remove();
+    }
+    if (!ok){ getSelection().selectAllChildren(pre); b.textContent = 'Ctrl+C'; return; }
+    card.classList.add('done'); b.classList.add('ok'); b.textContent = '복사됨';
+    clearTimeout(b.t); b.t = setTimeout(function(){ b.classList.remove('ok'); b.textContent = '다시 복사'; }, 2000);
+  };
+});
+var links = [].slice.call(document.querySelectorAll('nav a'));
+var secs = links.map(function(a){ return document.querySelector(a.hash); });
+function mark(){
+  var i = 0; secs.forEach(function(s, n){ if (s.getBoundingClientRect().top < 140) i = n; });
+  if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) i = secs.length - 1;
+  links.forEach(function(a, n){ a.classList.toggle('on', n === i); });
+}
+addEventListener('scroll', mark, {passive:true}); mark();
+</script>
+</body>
+</html>
