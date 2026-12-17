@@ -179,8 +179,8 @@ const PRACTICE_FILES = {
       { name: "실습1-4청년취업역량강화사업_결과보고서.docx", href: "files/p1_youth_result_report.docx", type: "스킬 적용 문서 ② · 실습 1-4 · DOCX 37KB", ext: "DOCX" },
     ]},
     { no: 2, group: "main", where: "PART 6", anchor: "session_6.html#practice", title: "실습 6 · 업무보고 서식 (Claude)", files: [
-      { name: "실습6-1업무보고(서식).odt", href: "files/p6_report_form.odt", type: "실습 6-1 첨부 서식 · ODT 13KB", ext: "ODT" },
-      { name: "결과6-1업무보고(결과).odt", href: "files/p6_report_result.odt", type: "결과 예시 · 공무원 정년연장 · ODT 13KB", ext: "ODT" },
+      { name: "실습6-1업무보고(서식).hwp", href: "files/p6_report_form.hwp", type: "실습 6-1 첨부 서식 · HWP 37KB", ext: "HWP" },
+      { name: "결과6-1업무보고(결과).hwp", href: "files/p6_report_result.hwp", type: "결과 예시 · 공무원 정년연장 · HWP 188KB", ext: "HWP" },
     ]},
     { no: 3, group: "appendix", where: "부록", anchor: "appendix.html#skill2", title: "부록 실습 2 · 의사결정 지원 스킬 (검토 보고서)", files: [
       { name: "부록_실습2_가을문화축제_개최규모_검토보고서.pdf", href: "files/p2_festival_scale_review.pdf", type: "작업 문서 · 실습 2-1·2-2 · 170KB" },
